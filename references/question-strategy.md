@@ -41,6 +41,17 @@ When an answer is vague, use one of these formats:
 - Do NOT complete a sentence the user started but didn't finish.
 - Do NOT use your training data to "know" what a profession entails and fill it in.
 
+## Term Translation: Jargon → Everyday Language
+
+When the template field contains a technical term the user may not understand, translate the question into everyday language:
+
+| Template Field | Wrong Question | Right Question |
+|---------------|---------------|---------------|
+| Timezone | "你的时区是什么？" | "你在哪个国家、哪个省、哪个城市？" |
+| Pronouns | "你的代词偏好？" | "我是该用'他'还是'她'来称呼你？" |
+
+Principle: **Don't ask users "what is X?" — ask "where are you?" or "how do you prefer?"** After the user answers, infer and write the correct technical value yourself.
+
 ## Writing the Field
 
 After clarity is confirmed, distill the answer into 1-3 sentences maximum. The field should read like a note you (the agent) would find useful when waking up to a new session, not like a verbatim transcript.

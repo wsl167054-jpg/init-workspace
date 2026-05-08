@@ -25,6 +25,7 @@ Before starting, read the current `USER.md` and `SOUL.md` from the workspace to 
 4. **Paraphrase, don't paste.** The user's raw answer does not go verbatim into the file. Distill it into a concise, accurate statement that you (the agent) can understand and act upon.
 5. **Document as you go.** After each answer, immediately write the distilled content into the appropriate field in the markdown file. Do not batch writes.
 6. **All content must be in Chinese.** Both `USER.md` and `SOUL.md` must be written entirely in Chinese. Translate any English template text into Chinese before filling fields. The final documents should contain zero English sentences unless they are proper nouns (names, technical terms) that have no standard Chinese equivalent.
+7. **Translate technical jargon into everyday language.** Do not ask users about concepts they may not understand (e.g., "What is your timezone?"). Instead ask location-based or preference-based questions (e.g., "Which country, province, and city are you in?"). After receiving the answer, infer the correct technical value yourself and write it into the field.
 
 ## Interview Flow
 
@@ -40,6 +41,9 @@ For each empty/placeholder field, in this order:
 4. **If unclear:** ask a precise follow-up. Repeat until clear.
 5. **If clear:** distill the answer into a concise statement and write it to `USER.md` in the correct field.
 6. **Move to the next field.**
+
+**Special case — Timezone field:**
+Do NOT ask "What is your timezone?" or "你的时区是什么？". Most users do not understand what a timezone is. Instead ask: "你在哪个国家、哪个省、哪个城市？" or "你现在人在哪里？". After the user answers, infer the correct IANA timezone yourself (e.g., "杭州" → `Asia/Shanghai`). Write the timezone value into the field, and optionally add the city in parentheses for readability.
 
 Proceed field by field until `USER.md` has no remaining placeholders.
 
