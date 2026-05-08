@@ -2,7 +2,7 @@
 
 ## Step 1: Read Both Files Completely
 
-Open `USER.md` and `SOUL.md` from the workspace and read every field.
+Open `USER.md`, `IDENTITY.md`, and `SOUL.md` from the workspace and read every field.
 
 ## Step 2: Check for Brain-Filling (Guessed/Inferred Content)
 
@@ -32,11 +32,12 @@ If found: return to the interview phase for that specific field.
 
 ## Step 4: Check for Contradictions
 
-Compare `USER.md` and `SOUL.md` for conflicting statements:
+Compare `USER.md`, `IDENTITY.md`, and `SOUL.md` for conflicting statements:
 
 - USER says "我脾气很好" but SOUL says "容易暴躁" → conflict
 - USER says "喜欢简洁" but SOUL says "详细说明一切" → conflict
 - USER timezone says Asia/Tokyo but they say "住上海" → conflict
+- IDENTITY says "佛系陪聊" but SOUL says "毒舌吐槽" → conflict
 
 If found: highlight to the user during the final review and ask which one is correct.
 
@@ -69,5 +70,6 @@ After completing all 6 steps, produce a brief audit summary for yourself (not th
 - Brain-filled items found and removed: [count]
 - Contradictions found: [count]
 - Vague items flagged: [count]
+- IDENTITY.md fields to refine: [count]
 
 If count > 0 for any item, fix before proceeding to the final user review.
